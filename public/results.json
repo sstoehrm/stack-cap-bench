@@ -1,6 +1,6 @@
 {
-  "source" : "token-comparision@aba189ec",
-  "imported" : "2026-11-23",
+  "source" : "token-comparision@95a9d648",
+  "imported" : "2026-11-29",
   "topics" : [ {
     "id" : "web",
     "label" : "Web development",
@@ -20152,6 +20152,21 @@
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
+    "run_id" : "20261126-233231",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 104629012,
+    "agent" : "grok 1.0.92",
+    "tool_calls" : 1791,
+    "project" : 5,
+    "wall_min" : 363.70556666666664,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 22.638343759999998,
+    "complete" : true,
+    "output_tokens" : 1376474,
+    "model" : "grok-4.7"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261016-114617",
     "attempts" : 23,
     "steps_passed" : 20,
@@ -20315,6 +20330,21 @@
     "complete" : true,
     "output_tokens" : 297136,
     "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261126-105229",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 85720865,
+    "agent" : "grok 1.0.92",
+    "tool_calls" : 2263,
+    "project" : 5,
+    "wall_min" : 366.5273833333333,
+    "stack" : "hotwire-rails",
+    "cost_usd" : 19.42543624,
+    "complete" : true,
+    "output_tokens" : 1390763,
+    "model" : "grok-4.7"
   }, {
     "effort" : "medium",
     "run_id" : "20261012-181720",
@@ -20692,6 +20722,21 @@
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
+    "run_id" : "20261126-165218",
+    "attempts" : 22,
+    "steps_passed" : 20,
+    "input_tokens" : 160165997,
+    "agent" : "grok 1.0.92",
+    "tool_calls" : 3264,
+    "project" : 5,
+    "wall_min" : 382.5912,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 33.21151139999999,
+    "complete" : true,
+    "output_tokens" : 1513228,
+    "model" : "grok-4.7"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261016-082342",
     "attempts" : 20,
     "steps_passed" : 20,
@@ -21035,6 +21080,21 @@
     "complete" : true,
     "output_tokens" : 319183,
     "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261126-173628",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 73583827,
+    "agent" : "grok 1.0.92",
+    "tool_calls" : 1818,
+    "project" : 5,
+    "wall_min" : 323.481,
+    "stack" : "react-go",
+    "cost_usd" : 16.872267439999995,
+    "complete" : true,
+    "output_tokens" : 1330841,
+    "model" : "grok-4.7"
   }, {
     "effort" : "medium",
     "run_id" : "20261016-082336",
@@ -21382,6 +21442,21 @@
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
+    "run_id" : "20261126-105234",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 86171911,
+    "agent" : "grok 1.0.92",
+    "tool_calls" : 2082,
+    "project" : 5,
+    "wall_min" : 327.4519,
+    "stack" : "solid-go",
+    "cost_usd" : 19.490181080000003,
+    "complete" : true,
+    "output_tokens" : 1334432,
+    "model" : "grok-4.7"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261016-155108",
     "attempts" : 20,
     "steps_passed" : 20,
@@ -21470,6 +21545,21 @@
     "complete" : true,
     "output_tokens" : 283902,
     "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261127-000246",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 82028662,
+    "agent" : "grok 1.0.92",
+    "tool_calls" : 2105,
+    "project" : 5,
+    "wall_min" : 328.0627166666667,
+    "stack" : "svelte-java",
+    "cost_usd" : 18.38242436,
+    "complete" : true,
+    "output_tokens" : 1316041,
+    "model" : "grok-4.7"
   }, {
     "effort" : "medium",
     "run_id" : "20261013-204034",
@@ -21757,6 +21847,21 @@
     "model" : "gpt-6.1-sol"
   }, {
     "effort" : "medium",
+    "run_id" : "20261129-100930",
+    "attempts" : 14,
+    "steps_passed" : 14,
+    "input_tokens" : 7577523,
+    "agent" : "claude-code 2.1.332",
+    "tool_calls" : 138,
+    "project" : 5,
+    "wall_min" : 36.3408,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 22.146580400000005,
+    "complete" : false,
+    "output_tokens" : 208103,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261016-101119",
     "attempts" : 20,
     "steps_passed" : 20,
@@ -21832,6 +21937,21 @@
     "model" : "grok-4.7"
   }, {
     "effort" : "medium",
+    "run_id" : "20261129-100935",
+    "attempts" : 16,
+    "steps_passed" : 15,
+    "input_tokens" : 8188879,
+    "agent" : "claude-code 2.1.332",
+    "tool_calls" : 155,
+    "project" : 5,
+    "wall_min" : 35.06133333333333,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 22.7330166,
+    "complete" : false,
+    "output_tokens" : 220861,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261013-204037",
     "attempts" : 20,
     "steps_passed" : 20,
@@ -21905,5 +22025,20 @@
     "complete" : true,
     "output_tokens" : 1311115,
     "model" : "grok-4.7"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261129-100940",
+    "attempts" : 15,
+    "steps_passed" : 15,
+    "input_tokens" : 7501823,
+    "agent" : "claude-code 2.1.332",
+    "tool_calls" : 153,
+    "project" : 5,
+    "wall_min" : 37.72725,
+    "stack" : "vue-go",
+    "cost_usd" : 22.089438600000005,
+    "complete" : false,
+    "output_tokens" : 219345,
+    "model" : "claude-fable-5-2"
   } ]
 }
