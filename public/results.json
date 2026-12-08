@@ -1,6 +1,6 @@
 {
-  "source" : "token-comparision@145306f2",
-  "imported" : "2026-12-06",
+  "source" : "token-comparision@b509f2a8",
+  "imported" : "2026-12-08",
   "topics" : [ {
     "id" : "web",
     "label" : "Web development",
@@ -9396,6 +9396,36 @@
     "output_tokens" : 37173,
     "model" : "gpt-6.2-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261207-184030",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 4405424,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 169,
+    "project" : 2,
+    "wall_min" : 11.348966666666668,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 1.86874035,
+    "complete" : true,
+    "output_tokens" : 104676,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-185355",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 3154759,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 152,
+    "project" : 2,
+    "wall_min" : 20.361433333333334,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 3.1535517,
+    "complete" : true,
+    "output_tokens" : 109263,
+    "model" : "gemini-4-neon"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-230259",
     "attempts" : 5,
@@ -14542,6 +14572,36 @@
     "model" : "gpt-6.2-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261207-234214",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1636858,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 110,
+    "project" : 3,
+    "wall_min" : 7.502316666666666,
+    "stack" : "angular-java",
+    "cost_usd" : 1.12989195,
+    "complete" : true,
+    "output_tokens" : 83407,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-235154",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1662000,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 129,
+    "project" : 3,
+    "wall_min" : 15.199066666666667,
+    "stack" : "angular-java",
+    "cost_usd" : 2.3817795000000004,
+    "complete" : true,
+    "output_tokens" : 92239,
+    "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260930-202039",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -14855,6 +14915,21 @@
     "complete" : true,
     "output_tokens" : 30237,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261208-012811",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1618508,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 89,
+    "project" : 3,
+    "wall_min" : 7.120916666666667,
+    "stack" : "babashka+hammer",
+    "cost_usd" : 1.0970180250000001,
+    "complete" : true,
+    "output_tokens" : 79654,
+    "model" : "gemini-4-hydrogen"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-212838",
@@ -15170,6 +15245,36 @@
     "complete" : true,
     "output_tokens" : 33731,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261208-010309",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 2120977,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 86,
+    "project" : 3,
+    "wall_min" : 9.4849,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 1.242771,
+    "complete" : true,
+    "output_tokens" : 89538,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261208-011310",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1464740,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 80,
+    "project" : 3,
+    "wall_min" : 13.1722,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 2.24333235,
+    "complete" : true,
+    "output_tokens" : 87862,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
     "run_id" : "20261011-060831",
@@ -17406,6 +17511,36 @@
     "output_tokens" : 26814,
     "model" : "gpt-6.2-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261208-000902",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1276583,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 94,
+    "project" : 3,
+    "wall_min" : 5.7736833333333335,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 0.9734703749999999,
+    "complete" : true,
+    "output_tokens" : 72810,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261208-001652",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1454562,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 98,
+    "project" : 3,
+    "wall_min" : 12.913966666666667,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 2.0634761999999998,
+    "complete" : true,
+    "output_tokens" : 79921,
+    "model" : "gemini-4-neon"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-223124",
     "attempts" : 6,
@@ -17736,6 +17871,36 @@
     "output_tokens" : 47676,
     "model" : "gpt-6.2-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261208-003138",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2978968,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 117,
+    "project" : 3,
+    "wall_min" : 10.5909,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 1.499678625,
+    "complete" : true,
+    "output_tokens" : 102145,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261208-004420",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2993377,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 122,
+    "project" : 3,
+    "wall_min" : 16.77365,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 3.0400618500000003,
+    "complete" : true,
+    "output_tokens" : 108449,
+    "model" : "gemini-4-neon"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-231630",
     "attempts" : 6,
@@ -18050,6 +18215,36 @@
     "complete" : true,
     "output_tokens" : 34457,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-191615",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1927954,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 87,
+    "project" : 3,
+    "wall_min" : 11.435583333333334,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 1.3558243500000002,
+    "complete" : true,
+    "output_tokens" : 100124,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-192957",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2121823,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 125,
+    "project" : 3,
+    "wall_min" : 19.293866666666666,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 2.7891004499999994,
+    "complete" : true,
+    "output_tokens" : 110454,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-235318",
@@ -18366,6 +18561,36 @@
     "output_tokens" : 28057,
     "model" : "gpt-6.2-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261207-213629",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1454802,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 78,
+    "project" : 3,
+    "wall_min" : 7.087933333333333,
+    "stack" : "react-go",
+    "cost_usd" : 0.9798882,
+    "complete" : true,
+    "output_tokens" : 70495,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-214621",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1312383,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 74,
+    "project" : 3,
+    "wall_min" : 12.459666666666667,
+    "stack" : "react-go",
+    "cost_usd" : 2.05761465,
+    "complete" : true,
+    "output_tokens" : 77616,
+    "model" : "gemini-4-neon"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-002803",
     "attempts" : 6,
@@ -18680,6 +18905,36 @@
     "complete" : true,
     "output_tokens" : 27336,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-222013",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1297238,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 81,
+    "project" : 3,
+    "wall_min" : 5.945566666666667,
+    "stack" : "react-rust",
+    "cost_usd" : 0.982809075,
+    "complete" : true,
+    "output_tokens" : 73541,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-232908",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1338838,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 88,
+    "project" : 3,
+    "wall_min" : 11.248783333333334,
+    "stack" : "react-rust",
+    "cost_usd" : 1.98473055,
+    "complete" : true,
+    "output_tokens" : 75033,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-005931",
@@ -18996,6 +19251,36 @@
     "output_tokens" : 28511,
     "model" : "gpt-6.2-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261207-201617",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2033162,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 98,
+    "project" : 3,
+    "wall_min" : 7.8749666666666664,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 1.2004905,
+    "complete" : true,
+    "output_tokens" : 83653,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-202606",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2179668,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 103,
+    "project" : 3,
+    "wall_min" : 15.9749,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 2.5304464500000003,
+    "complete" : true,
+    "output_tokens" : 90940,
+    "model" : "gemini-4-neon"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-013500",
     "attempts" : 6,
@@ -19310,6 +19595,36 @@
     "complete" : true,
     "output_tokens" : 35009,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-195122",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1296281,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 78,
+    "project" : 3,
+    "wall_min" : 6.676083333333334,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 0.9613469999999998,
+    "complete" : true,
+    "output_tokens" : 71414,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-200006",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1260585,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 79,
+    "project" : 3,
+    "wall_min" : 14.278083333333333,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 2.1934215000000004,
+    "complete" : true,
+    "output_tokens" : 88502,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
     "run_id" : "20261011-061748",
@@ -19941,6 +20256,36 @@
     "output_tokens" : 24124,
     "model" : "gpt-6.2-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261207-204357",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1212614,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 74,
+    "project" : 3,
+    "wall_min" : 5.788016666666667,
+    "stack" : "svelte-java",
+    "cost_usd" : 0.928805625,
+    "complete" : true,
+    "output_tokens" : 67251,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-205143",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1293602,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 107,
+    "project" : 3,
+    "wall_min" : 12.513433333333333,
+    "stack" : "svelte-java",
+    "cost_usd" : 1.9803258,
+    "complete" : true,
+    "output_tokens" : 77945,
+    "model" : "gemini-4-neon"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-025223",
     "attempts" : 6,
@@ -20255,6 +20600,36 @@
     "complete" : true,
     "output_tokens" : 26339,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-210608",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1433481,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 84,
+    "project" : 3,
+    "wall_min" : 8.10535,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 0.982392225,
+    "complete" : true,
+    "output_tokens" : 69763,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-211733",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1723668,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 103,
+    "project" : 3,
+    "wall_min" : 16.135233333333332,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 2.2469067000000003,
+    "complete" : true,
+    "output_tokens" : 82779,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
     "run_id" : "20261011-061059",
@@ -21517,6 +21892,36 @@
     "model" : "gpt-6.2-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261207-220048",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1117966,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 72,
+    "project" : 3,
+    "wall_min" : 5.04945,
+    "stack" : "vue-go",
+    "cost_usd" : 0.859595475,
+    "complete" : true,
+    "output_tokens" : 62991,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261207-220742",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1101816,
+    "agent" : "agy 1.5.25",
+    "tool_calls" : 71,
+    "project" : 3,
+    "wall_min" : 10.666983333333333,
+    "stack" : "vue-go",
+    "cost_usd" : 1.7921814,
+    "complete" : true,
+    "output_tokens" : 72790,
+    "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261016-082339",
     "attempts" : 21,
     "steps_passed" : 20,
@@ -22476,6 +22881,21 @@
     "output_tokens" : 1513228,
     "model" : "grok-4.7"
   }, {
+    "effort" : "high",
+    "run_id" : "20261206-203656",
+    "attempts" : 22,
+    "steps_passed" : 20,
+    "input_tokens" : 51847721,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 575,
+    "project" : 5,
+    "wall_min" : 155.85381666666666,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 87.175102,
+    "complete" : true,
+    "output_tokens" : 912799,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-082342",
     "attempts" : 20,
@@ -22564,6 +22984,21 @@
     "cost_usd" : 28.027383599999993,
     "complete" : true,
     "output_tokens" : 269985,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261206-235311",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 20766797,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 332,
+    "project" : 5,
+    "wall_min" : 82.18185,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 48.65435239999999,
+    "complete" : true,
+    "output_tokens" : 526622,
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
@@ -22656,6 +23091,21 @@
     "output_tokens" : 343881,
     "model" : "claude-fable-5-2"
   }, {
+    "effort" : "high",
+    "run_id" : "20261207-014813",
+    "attempts" : 22,
+    "steps_passed" : 20,
+    "input_tokens" : 36639363,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 460,
+    "project" : 5,
+    "wall_min" : 121.44611666666667,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 66.88469140000001,
+    "complete" : true,
+    "output_tokens" : 706706,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261012-201311",
     "attempts" : 23,
@@ -22744,6 +23194,21 @@
     "cost_usd" : 33.653115,
     "complete" : true,
     "output_tokens" : 301516,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261207-042942",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 28898223,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 406,
+    "project" : 5,
+    "wall_min" : 114.30018333333334,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 58.67007960000001,
+    "complete" : true,
+    "output_tokens" : 622739,
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
@@ -22836,6 +23301,21 @@
     "output_tokens" : 1330841,
     "model" : "grok-4.7"
   }, {
+    "effort" : "high",
+    "run_id" : "20261207-072156",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 26066930,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 429,
+    "project" : 5,
+    "wall_min" : 86.92891666666667,
+    "stack" : "react-go",
+    "cost_usd" : 54.2270004,
+    "complete" : true,
+    "output_tokens" : 548325,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-082336",
     "attempts" : 20,
@@ -22924,6 +23404,21 @@
     "cost_usd" : 30.744399800000007,
     "complete" : true,
     "output_tokens" : 289409,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261207-095145",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 23388076,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 355,
+    "project" : 5,
+    "wall_min" : 112.87543333333333,
+    "stack" : "react-rust",
+    "cost_usd" : 52.682107800000004,
+    "complete" : true,
+    "output_tokens" : 542077,
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
@@ -23016,6 +23511,21 @@
     "output_tokens" : 291483,
     "model" : "claude-fable-5-2"
   }, {
+    "effort" : "high",
+    "run_id" : "20261207-200300",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 27080700,
+    "agent" : "claude-code 2.1.337",
+    "tool_calls" : 380,
+    "project" : 5,
+    "wall_min" : 98.69926666666667,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 55.6763034,
+    "complete" : true,
+    "output_tokens" : 579067,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261012-201824",
     "attempts" : 22,
@@ -23104,6 +23614,21 @@
     "cost_usd" : 31.361611999999997,
     "complete" : true,
     "output_tokens" : 287807,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261207-222127",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 23553748,
+    "agent" : "claude-code 2.1.337, claude-code 2.1.339",
+    "tool_calls" : 351,
+    "project" : 5,
+    "wall_min" : 102.23083333333334,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 54.26107600000002,
+    "complete" : true,
+    "output_tokens" : 566602,
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
@@ -23195,6 +23720,21 @@
     "complete" : true,
     "output_tokens" : 1334432,
     "model" : "grok-4.7"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261208-004309",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 26320041,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 398,
+    "project" : 5,
+    "wall_min" : 92.30675,
+    "stack" : "solid-go",
+    "cost_usd" : 54.9399866,
+    "complete" : true,
+    "output_tokens" : 572794,
+    "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
     "run_id" : "20261016-155108",
@@ -23301,6 +23841,21 @@
     "output_tokens" : 1316041,
     "model" : "grok-4.7"
   }, {
+    "effort" : "high",
+    "run_id" : "20261208-024913",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 25909682,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 400,
+    "project" : 5,
+    "wall_min" : 101.53485,
+    "stack" : "svelte-java",
+    "cost_usd" : 53.0226664,
+    "complete" : true,
+    "output_tokens" : 551643,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261013-204034",
     "attempts" : 20,
@@ -23391,6 +23946,21 @@
     "output_tokens" : 296515,
     "model" : "claude-fable-5-2"
   }, {
+    "effort" : "high",
+    "run_id" : "20261208-051023",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 23843331,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 368,
+    "project" : 5,
+    "wall_min" : 93.99783333333333,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 51.3794816,
+    "complete" : true,
+    "output_tokens" : 538360,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-114622",
     "attempts" : 20,
@@ -23479,6 +24049,21 @@
     "cost_usd" : 28.8803442,
     "complete" : true,
     "output_tokens" : 276562,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261208-072724",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 24029991,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 350,
+    "project" : 5,
+    "wall_min" : 88.36781666666667,
+    "stack" : "sveltekit-ts",
+    "cost_usd" : 51.137569305,
+    "complete" : true,
+    "output_tokens" : 545075,
     "model" : "claude-fable-5-2"
   }, {
     "effort" : "medium",
@@ -23601,6 +24186,21 @@
     "output_tokens" : 347642,
     "model" : "claude-fable-5-2"
   }, {
+    "effort" : "high",
+    "run_id" : "20261208-093141",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 34519182,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 412,
+    "project" : 5,
+    "wall_min" : 106.23533333333333,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 64.6175934,
+    "complete" : true,
+    "output_tokens" : 667951,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-101119",
     "attempts" : 20,
@@ -23691,6 +24291,21 @@
     "output_tokens" : 311176,
     "model" : "claude-fable-5-2"
   }, {
+    "effort" : "high",
+    "run_id" : "20261208-115951",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 24562147,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 368,
+    "project" : 5,
+    "wall_min" : 87.98701666666666,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 55.3069936,
+    "complete" : true,
+    "output_tokens" : 578668,
+    "model" : "claude-fable-5-2"
+  }, {
     "effort" : "medium",
     "run_id" : "20261013-204037",
     "attempts" : 20,
@@ -23779,6 +24394,21 @@
     "cost_usd" : 31.355151400000004,
     "complete" : true,
     "output_tokens" : 301857,
+    "model" : "claude-fable-5-2"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261208-140141",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 28994781,
+    "agent" : "claude-code 2.1.339",
+    "tool_calls" : 421,
+    "project" : 5,
+    "wall_min" : 90.55463333333333,
+    "stack" : "vue-go",
+    "cost_usd" : 58.17161999999999,
+    "complete" : true,
+    "output_tokens" : 600874,
     "model" : "claude-fable-5-2"
   } ]
 }
