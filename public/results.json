@@ -1,6 +1,6 @@
 {
-  "source" : "token-comparision@b509f2a8",
-  "imported" : "2026-12-08",
+  "source" : "token-comparision@cf2f61ee",
+  "imported" : "2026-12-13",
   "topics" : [ {
     "id" : "web",
     "label" : "Web development",
@@ -442,6 +442,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-162155",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 478701,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 28,
+    "project" : 1,
+    "wall_min" : 4.596616666666667,
+    "stack" : "babashka",
+    "cost_usd" : 0.8631968000000001,
+    "complete" : true,
+    "output_tokens" : 9233,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-165229",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 732824,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 94,
+    "project" : 1,
+    "wall_min" : 5.94545,
+    "stack" : "babashka",
+    "cost_usd" : 1.1291056,
+    "complete" : true,
+    "output_tokens" : 12091,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-091547",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -845,6 +875,36 @@
     "complete" : true,
     "output_tokens" : 81775,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-162159",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 384682,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 23,
+    "project" : 1,
+    "wall_min" : 3.71855,
+    "stack" : "bash",
+    "cost_usd" : 0.6848159999999999,
+    "complete" : true,
+    "output_tokens" : 7672,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-165556",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 592846,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 52,
+    "project" : 1,
+    "wall_min" : 5.613883333333333,
+    "stack" : "bash",
+    "cost_usd" : 0.9673328,
+    "complete" : true,
+    "output_tokens" : 11625,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20261119-184417",
@@ -1462,6 +1522,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-162544",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 433879,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 32,
+    "project" : 1,
+    "wall_min" : 4.7165,
+    "stack" : "c",
+    "cost_usd" : 0.8858608,
+    "complete" : true,
+    "output_tokens" : 10252,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-165829",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 551204,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 72,
+    "project" : 1,
+    "wall_min" : 5.7596,
+    "stack" : "c",
+    "cost_usd" : 1.1437823999999999,
+    "complete" : true,
+    "output_tokens" : 13372,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-092439",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -1865,6 +1955,36 @@
     "complete" : true,
     "output_tokens" : 67622,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-162635",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 397044,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 26,
+    "project" : 1,
+    "wall_min" : 3.97605,
+    "stack" : "clojure",
+    "cost_usd" : 0.7483439999999999,
+    "complete" : true,
+    "output_tokens" : 7031,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-170136",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 793976,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 61,
+    "project" : 1,
+    "wall_min" : 6.793166666666667,
+    "stack" : "clojure",
+    "cost_usd" : 1.2315407999999999,
+    "complete" : true,
+    "output_tokens" : 13025,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20261013-222029",
@@ -2272,6 +2392,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-163030",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 397833,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 24,
+    "project" : 1,
+    "wall_min" : 4.069533333333333,
+    "stack" : "cpp",
+    "cost_usd" : 0.7349488,
+    "complete" : true,
+    "output_tokens" : 8338,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-170417",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 644115,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 65,
+    "project" : 1,
+    "wall_min" : 5.540316666666667,
+    "stack" : "cpp",
+    "cost_usd" : 1.192808,
+    "complete" : true,
+    "output_tokens" : 12018,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-093153",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -2675,6 +2825,36 @@
     "complete" : true,
     "output_tokens" : 71789,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-163058",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 451242,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 27,
+    "project" : 1,
+    "wall_min" : 4.209333333333333,
+    "stack" : "elixir",
+    "cost_usd" : 0.746248,
+    "complete" : true,
+    "output_tokens" : 8299,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-170848",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 677720,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 44,
+    "project" : 1,
+    "wall_min" : 6.2059,
+    "stack" : "elixir",
+    "cost_usd" : 1.1462592,
+    "complete" : true,
+    "output_tokens" : 12548,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20260929-093947",
@@ -3082,6 +3262,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-163437",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 405586,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 32,
+    "project" : 1,
+    "wall_min" : 3.84155,
+    "stack" : "go",
+    "cost_usd" : 0.7643808,
+    "complete" : true,
+    "output_tokens" : 7888,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-170953",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 647148,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 55,
+    "project" : 1,
+    "wall_min" : 5.51645,
+    "stack" : "go",
+    "cost_usd" : 1.038824,
+    "complete" : true,
+    "output_tokens" : 11453,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-094649",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -3487,6 +3697,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-163521",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 473590,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 29,
+    "project" : 1,
+    "wall_min" : 4.556916666666667,
+    "stack" : "ocaml",
+    "cost_usd" : 0.871264,
+    "complete" : true,
+    "output_tokens" : 9630,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-171511",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 782538,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 87,
+    "project" : 1,
+    "wall_min" : 7.946583333333334,
+    "stack" : "ocaml",
+    "cost_usd" : 1.3210896,
+    "complete" : true,
+    "output_tokens" : 16919,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-095522",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -3890,6 +4130,36 @@
     "complete" : true,
     "output_tokens" : 68544,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-163831",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 549025,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 35,
+    "project" : 1,
+    "wall_min" : 4.633083333333333,
+    "stack" : "odin",
+    "cost_usd" : 0.8317472,
+    "complete" : true,
+    "output_tokens" : 9509,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-171526",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 922527,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 81,
+    "project" : 1,
+    "wall_min" : 6.949716666666666,
+    "stack" : "odin",
+    "cost_usd" : 1.4178368,
+    "complete" : true,
+    "output_tokens" : 14225,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "low",
     "run_id" : "20261011-062456",
@@ -4297,6 +4567,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-163958",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 414787,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 26,
+    "project" : 1,
+    "wall_min" : 3.87395,
+    "stack" : "perl",
+    "cost_usd" : 0.7982575999999999,
+    "complete" : true,
+    "output_tokens" : 8208,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-172226",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 584258,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 49,
+    "project" : 1,
+    "wall_min" : 5.17785,
+    "stack" : "perl",
+    "cost_usd" : 0.9388080000000001,
+    "complete" : true,
+    "output_tokens" : 11073,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-073119",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -4700,6 +5000,36 @@
     "complete" : true,
     "output_tokens" : 61562,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-164311",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 305460,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 46,
+    "project" : 1,
+    "wall_min" : 2.8701166666666666,
+    "stack" : "python",
+    "cost_usd" : 0.5682031999999999,
+    "complete" : true,
+    "output_tokens" : 5547,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-172312",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 542501,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 52,
+    "project" : 1,
+    "wall_min" : 4.33105,
+    "stack" : "python",
+    "cost_usd" : 0.8945424,
+    "complete" : true,
+    "output_tokens" : 8760,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20260929-100428",
@@ -5107,6 +5437,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-164353",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 384682,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 22,
+    "project" : 1,
+    "wall_min" : 3.91735,
+    "stack" : "rust",
+    "cost_usd" : 0.7538656,
+    "complete" : true,
+    "output_tokens" : 8620,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-172736",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 710029,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 78,
+    "project" : 1,
+    "wall_min" : 6.2193,
+    "stack" : "rust",
+    "cost_usd" : 1.1988192,
+    "complete" : true,
+    "output_tokens" : 13237,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-101110",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -5510,6 +5870,36 @@
     "complete" : true,
     "output_tokens" : 64466,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-164608",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 438816,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 25,
+    "project" : 1,
+    "wall_min" : 4.162933333333333,
+    "stack" : "svelte-java",
+    "cost_usd" : 0.7575344,
+    "complete" : true,
+    "output_tokens" : 8683,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-172741",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 695820,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 63,
+    "project" : 1,
+    "wall_min" : 6.234016666666666,
+    "stack" : "svelte-java",
+    "cost_usd" : 1.1804144,
+    "complete" : true,
+    "output_tokens" : 13211,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20260929-101803",
@@ -5917,6 +6307,36 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-164752",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 569218,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 38,
+    "project" : 1,
+    "wall_min" : 4.5082,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 0.8689152,
+    "complete" : true,
+    "output_tokens" : 8710,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-173352",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 753342,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 65,
+    "project" : 1,
+    "wall_min" : 5.70775,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 1.0519088,
+    "complete" : true,
+    "output_tokens" : 11189,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261013-223049",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -6321,6 +6741,36 @@
     "output_tokens" : 83763,
     "model" : "gemini-4-neon"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261213-165023",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 614621,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 47,
+    "project" : 1,
+    "wall_min" : 5.49465,
+    "stack" : "zig",
+    "cost_usd" : 0.9739792,
+    "complete" : true,
+    "output_tokens" : 10768,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261213-173400",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1293655,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 82,
+    "project" : 1,
+    "wall_min" : 8.077066666666667,
+    "stack" : "zig",
+    "cost_usd" : 1.9773952000000001,
+    "complete" : true,
+    "output_tokens" : 16053,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-220112",
     "attempts" : 5,
@@ -6667,6 +7117,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-173941",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1519294,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 62,
+    "project" : 2,
+    "wall_min" : 9.2009,
+    "stack" : "angular-java",
+    "cost_usd" : 1.9147584000000002,
+    "complete" : true,
+    "output_tokens" : 17902,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260930-195141",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -7010,6 +7475,21 @@
     "complete" : true,
     "output_tokens" : 86539,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-174208",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2131797,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 74,
+    "project" : 2,
+    "wall_min" : 10.401816666666667,
+    "stack" : "babashka+hammer",
+    "cost_usd" : 2.2607152,
+    "complete" : true,
+    "output_tokens" : 18938,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-223005",
@@ -7355,6 +7835,21 @@
     "complete" : true,
     "output_tokens" : 83830,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-175033",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2123756,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 69,
+    "project" : 2,
+    "wall_min" : 10.836,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 2.2960336,
+    "complete" : true,
+    "output_tokens" : 19897,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "low",
     "run_id" : "20261011-054401",
@@ -7702,6 +8197,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-175356",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1877011,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 68,
+    "project" : 2,
+    "wall_min" : 10.114366666666667,
+    "stack" : "django-python",
+    "cost_usd" : 2.08,
+    "complete" : true,
+    "output_tokens" : 19145,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-055155",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -8045,6 +8555,21 @@
     "complete" : true,
     "output_tokens" : 90709,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-180255",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1783298,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 68,
+    "project" : 2,
+    "wall_min" : 9.995183333333333,
+    "stack" : "hotwire-rails",
+    "cost_usd" : 2.1219648,
+    "complete" : true,
+    "output_tokens" : 17754,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-220256",
@@ -8392,6 +8917,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-180533",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1556676,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 55,
+    "project" : 2,
+    "wall_min" : 9.635633333333333,
+    "stack" : "htmx-go",
+    "cost_usd" : 1.9645904,
+    "complete" : true,
+    "output_tokens" : 18481,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-053534",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -8735,6 +9275,21 @@
     "complete" : true,
     "output_tokens" : 86258,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-181437",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1582591,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 51,
+    "project" : 2,
+    "wall_min" : 9.150483333333334,
+    "stack" : "htmx-python",
+    "cost_usd" : 1.9604784,
+    "complete" : true,
+    "output_tokens" : 17208,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-222049",
@@ -9082,6 +9637,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-181635",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1732021,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 65,
+    "project" : 2,
+    "wall_min" : 10.333416666666666,
+    "stack" : "htmx-thymeleaf-java",
+    "cost_usd" : 2.0221072,
+    "complete" : true,
+    "output_tokens" : 20576,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-055532",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -9425,6 +9995,21 @@
     "complete" : true,
     "output_tokens" : 109263,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-182512",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2753806,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 84,
+    "project" : 2,
+    "wall_min" : 13.513716666666667,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 2.921904,
+    "complete" : true,
+    "output_tokens" : 26440,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-230259",
@@ -9771,6 +10356,21 @@
     "output_tokens" : 74522,
     "model" : "gemini-4-neon"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261213-182837",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1549802,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 56,
+    "project" : 2,
+    "wall_min" : 8.782366666666666,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 1.7167072000000003,
+    "complete" : true,
+    "output_tokens" : 16796,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-232906",
     "attempts" : 5,
@@ -10115,6 +10715,21 @@
     "complete" : true,
     "output_tokens" : 95780,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-183849",
+    "attempts" : 7,
+    "steps_passed" : 5,
+    "input_tokens" : 3294357,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 96,
+    "project" : 2,
+    "wall_min" : 15.139933333333333,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 3.2560816,
+    "complete" : true,
+    "output_tokens" : 27442,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-001346",
@@ -10461,6 +11076,21 @@
     "output_tokens" : 90818,
     "model" : "gemini-4-neon"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261213-184019",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1906743,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 71,
+    "project" : 2,
+    "wall_min" : 10.573483333333334,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 1.9843648,
+    "complete" : true,
+    "output_tokens" : 19417,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-004230",
     "attempts" : 5,
@@ -10805,6 +11435,21 @@
     "complete" : true,
     "output_tokens" : 73247,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-185313",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1587692,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 62,
+    "project" : 2,
+    "wall_min" : 9.6179,
+    "stack" : "react-go",
+    "cost_usd" : 1.944312,
+    "complete" : true,
+    "output_tokens" : 18775,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-010701",
@@ -11151,6 +11796,21 @@
     "output_tokens" : 75751,
     "model" : "gemini-4-neon"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261213-185628",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1478148,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 55,
+    "project" : 2,
+    "wall_min" : 9.567766666666667,
+    "stack" : "react-rust",
+    "cost_usd" : 1.8275632000000002,
+    "complete" : true,
+    "output_tokens" : 19063,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-013354",
     "attempts" : 6,
@@ -11495,6 +12155,21 @@
     "complete" : true,
     "output_tokens" : 83981,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-190414",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 2054788,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 74,
+    "project" : 2,
+    "wall_min" : 10.3095,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 2.3640640000000004,
+    "complete" : true,
+    "output_tokens" : 19024,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-020538",
@@ -11842,6 +12517,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-190727",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 2091320,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 70,
+    "project" : 2,
+    "wall_min" : 11.221933333333334,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 2.1791616,
+    "complete" : true,
+    "output_tokens" : 19936,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-060247",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -12185,6 +12875,21 @@
     "complete" : true,
     "output_tokens" : 78710,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-191624",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1433559,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 53,
+    "project" : 2,
+    "wall_min" : 9.075733333333334,
+    "stack" : "solid-go",
+    "cost_usd" : 1.8172560000000002,
+    "complete" : true,
+    "output_tokens" : 18822,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-024524",
@@ -12530,6 +13235,21 @@
     "complete" : true,
     "output_tokens" : 76298,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-192030",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1263124,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 59,
+    "project" : 2,
+    "wall_min" : 8.82045,
+    "stack" : "svelte-java",
+    "cost_usd" : 1.6666864,
+    "complete" : true,
+    "output_tokens" : 17699,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "high",
     "run_id" : "20260929-211659",
@@ -12877,6 +13597,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-192653",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1537773,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 60,
+    "project" : 2,
+    "wall_min" : 8.87345,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 1.8054704000000004,
+    "complete" : true,
+    "output_tokens" : 16946,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-055535",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -13220,6 +13955,21 @@
     "complete" : true,
     "output_tokens" : 72809,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-193056",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1421239,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 58,
+    "project" : 2,
+    "wall_min" : 8.606366666666666,
+    "stack" : "sveltekit-ts",
+    "cost_usd" : 1.6707424,
+    "complete" : true,
+    "output_tokens" : 16091,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-221211",
@@ -13567,6 +14317,21 @@
     "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-193722",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1559466,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 70,
+    "project" : 2,
+    "wall_min" : 9.744433333333333,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 1.9717280000000001,
+    "complete" : true,
+    "output_tokens" : 19512,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261004-215501",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -13910,6 +14675,21 @@
     "complete" : true,
     "output_tokens" : 75576,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-194057",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1699238,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 60,
+    "project" : 2,
+    "wall_min" : 9.490616666666666,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 1.8763536,
+    "complete" : true,
+    "output_tokens" : 18795,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "high",
     "run_id" : "20260929-214020",
@@ -14255,6 +15035,21 @@
     "complete" : true,
     "output_tokens" : 72412,
     "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-194845",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1620817,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 65,
+    "project" : 2,
+    "wall_min" : 9.85505,
+    "stack" : "vue-go",
+    "cost_usd" : 1.912216,
+    "complete" : true,
+    "output_tokens" : 19130,
+    "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
     "run_id" : "20260930-040608",
@@ -14930,6 +15725,21 @@
     "complete" : true,
     "output_tokens" : 79654,
     "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-171253",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1595091,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 85,
+    "project" : 3,
+    "wall_min" : 14.84425,
+    "stack" : "babashka+hammer",
+    "cost_usd" : 2.3433882,
+    "complete" : true,
+    "output_tokens" : 91167,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-212838",
@@ -15622,6 +16432,21 @@
     "model" : "gpt-6.2-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-194729",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1829964,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 112,
+    "project" : 3,
+    "wall_min" : 9.418666666666667,
+    "stack" : "django-python",
+    "cost_usd" : 1.166692125,
+    "complete" : true,
+    "output_tokens" : 84848,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-104300",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -16252,6 +17077,36 @@
     "model" : "gpt-6.2-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-174549",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 3083097,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 108,
+    "project" : 3,
+    "wall_min" : 12.6878,
+    "stack" : "htmx-go",
+    "cost_usd" : 1.6683249,
+    "complete" : true,
+    "output_tokens" : 125043,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-180024",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 3108135,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 119,
+    "project" : 3,
+    "wall_min" : 18.593666666666667,
+    "stack" : "htmx-go",
+    "cost_usd" : 3.75935775,
+    "complete" : true,
+    "output_tokens" : 143647,
+    "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-060517",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -16567,6 +17422,36 @@
     "model" : "gpt-6.2-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-192007",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2261951,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 120,
+    "project" : 3,
+    "wall_min" : 8.0175,
+    "stack" : "htmx-python",
+    "cost_usd" : 1.3377936750000001,
+    "complete" : true,
+    "output_tokens" : 99828,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-193006",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2265633,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 135,
+    "project" : 3,
+    "wall_min" : 15.360166666666666,
+    "stack" : "htmx-python",
+    "cost_usd" : 3.00108465,
+    "complete" : true,
+    "output_tokens" : 119002,
+    "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261004-230049",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -16880,6 +17765,36 @@
     "complete" : true,
     "output_tokens" : 35360,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-184325",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 3763029,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 120,
+    "project" : 3,
+    "wall_min" : 13.50395,
+    "stack" : "htmx-thymeleaf-java",
+    "cost_usd" : 1.831343175,
+    "complete" : true,
+    "output_tokens" : 133338,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-185908",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 3171523,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 140,
+    "project" : 3,
+    "wall_min" : 18.90025,
+    "stack" : "htmx-thymeleaf-java",
+    "cost_usd" : 3.71767845,
+    "complete" : true,
+    "output_tokens" : 138990,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "medium",
     "run_id" : "20261011-105214",
@@ -21262,6 +22177,36 @@
     "model" : "gpt-6.2-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261213-182111",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1460418,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 87,
+    "project" : 3,
+    "wall_min" : 6.753316666666667,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 1.069229925,
+    "complete" : true,
+    "output_tokens" : 80650,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-182955",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1486190,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 111,
+    "project" : 3,
+    "wall_min" : 11.444733333333334,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 2.34930045,
+    "complete" : true,
+    "output_tokens" : 92562,
+    "model" : "gemini-4-neon"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261004-223332",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -21575,6 +22520,36 @@
     "complete" : true,
     "output_tokens" : 25679,
     "model" : "gpt-6.2-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-172712",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1198968,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 68,
+    "project" : 3,
+    "wall_min" : 5.5693,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 0.9373231500000001,
+    "complete" : true,
+    "output_tokens" : 69848,
+    "model" : "gemini-4-hydrogen"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261213-173431",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1178564,
+    "agent" : "agy 1.5.30",
+    "tool_calls" : 69,
+    "project" : 3,
+    "wall_min" : 9.521383333333333,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 1.9415185499999998,
+    "complete" : true,
+    "output_tokens" : 75194,
+    "model" : "gemini-4-neon"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-033356",
