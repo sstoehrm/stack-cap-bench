@@ -1,6 +1,6 @@
 {
-  "source" : "token-comparision@9b690dde",
-  "imported" : "2026-12-16",
+  "source" : "token-comparision@eeee32ea",
+  "imported" : "2026-12-24",
   "topics" : [ {
     "id" : "web",
     "label" : "Web development",
@@ -472,6 +472,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-105654",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 404628,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 2.060033333333333,
+    "stack" : "babashka",
+    "cost_usd" : 0.9155696,
+    "complete" : true,
+    "output_tokens" : 15859,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-110938",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 349566,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 10,
+    "project" : 1,
+    "wall_min" : 2.0012,
+    "stack" : "babashka",
+    "cost_usd" : 0.8685494,
+    "complete" : true,
+    "output_tokens" : 15259,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-091547",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -905,6 +935,36 @@
     "complete" : true,
     "output_tokens" : 11625,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-105657",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 435821,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 13,
+    "project" : 1,
+    "wall_min" : 2.1294666666666666,
+    "stack" : "bash",
+    "cost_usd" : 0.9235706,
+    "complete" : true,
+    "output_tokens" : 15476,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111042",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 571270,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 19,
+    "project" : 1,
+    "wall_min" : 3.0709833333333334,
+    "stack" : "bash",
+    "cost_usd" : 1.1325642,
+    "complete" : true,
+    "output_tokens" : 20883,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261119-184417",
@@ -1552,6 +1612,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-105700",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 358574,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 9,
+    "project" : 1,
+    "wall_min" : 2.5625166666666668,
+    "stack" : "c",
+    "cost_usd" : 1.1377738,
+    "complete" : true,
+    "output_tokens" : 21623,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111143",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 388859,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 3.1515333333333335,
+    "stack" : "c",
+    "cost_usd" : 1.2833223999999999,
+    "complete" : true,
+    "output_tokens" : 25914,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-092439",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -1985,6 +2075,36 @@
     "complete" : true,
     "output_tokens" : 13025,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-105903",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 388946,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 2.905466666666667,
+    "stack" : "clojure",
+    "cost_usd" : 1.0102772,
+    "complete" : true,
+    "output_tokens" : 18348,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111217",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 462305,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 13,
+    "project" : 1,
+    "wall_min" : 3.3699166666666667,
+    "stack" : "clojure",
+    "cost_usd" : 1.1760785999999999,
+    "complete" : true,
+    "output_tokens" : 22297,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261013-222029",
@@ -2422,6 +2542,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-105910",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 366905,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 10,
+    "project" : 1,
+    "wall_min" : 2.1221833333333335,
+    "stack" : "cpp",
+    "cost_usd" : 0.9321994,
+    "complete" : true,
+    "output_tokens" : 16260,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111352",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 441071,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 12,
+    "project" : 1,
+    "wall_min" : 3.0079166666666666,
+    "stack" : "cpp",
+    "cost_usd" : 1.1580536,
+    "complete" : true,
+    "output_tokens" : 21892,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-093153",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -2855,6 +3005,36 @@
     "complete" : true,
     "output_tokens" : 12548,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-105938",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 635175,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 20,
+    "project" : 1,
+    "wall_min" : 5.712516666666667,
+    "stack" : "elixir",
+    "cost_usd" : 1.3351956,
+    "complete" : true,
+    "output_tokens" : 24515,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111457",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 630876,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 17,
+    "project" : 1,
+    "wall_min" : 7.212433333333333,
+    "stack" : "elixir",
+    "cost_usd" : 1.4906262,
+    "complete" : true,
+    "output_tokens" : 31234,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20260929-093947",
@@ -3292,6 +3472,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-110122",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 333400,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 9,
+    "project" : 1,
+    "wall_min" : 1.7756,
+    "stack" : "go",
+    "cost_usd" : 0.8627416000000001,
+    "complete" : true,
+    "output_tokens" : 14532,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111556",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 453786,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 13,
+    "project" : 1,
+    "wall_min" : 2.6038,
+    "stack" : "go",
+    "cost_usd" : 1.0922786000000002,
+    "complete" : true,
+    "output_tokens" : 19861,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-094649",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -3727,6 +3937,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-110215",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 361020,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 10,
+    "project" : 1,
+    "wall_min" : 2.1772666666666667,
+    "stack" : "ocaml",
+    "cost_usd" : 0.9586201999999999,
+    "complete" : true,
+    "output_tokens" : 17152,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111657",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 463340,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 14,
+    "project" : 1,
+    "wall_min" : 3.3747666666666665,
+    "stack" : "ocaml",
+    "cost_usd" : 1.2626124,
+    "complete" : true,
+    "output_tokens" : 26260,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-095522",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -4160,6 +4400,36 @@
     "complete" : true,
     "output_tokens" : 14225,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-110313",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 428760,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 12,
+    "project" : 1,
+    "wall_min" : 2.3028833333333334,
+    "stack" : "odin",
+    "cost_usd" : 1.0182636,
+    "complete" : true,
+    "output_tokens" : 17015,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-111837",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 646659,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 21,
+    "project" : 1,
+    "wall_min" : 5.65,
+    "stack" : "odin",
+    "cost_usd" : 1.3652620000000002,
+    "complete" : true,
+    "output_tokens" : 25923,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "low",
     "run_id" : "20261011-062456",
@@ -4597,6 +4867,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-110430",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 359145,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 10,
+    "project" : 1,
+    "wall_min" : 2.009116666666667,
+    "stack" : "perl",
+    "cost_usd" : 0.913149,
+    "complete" : true,
+    "output_tokens" : 15318,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-112024",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 460472,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 13,
+    "project" : 1,
+    "wall_min" : 2.940733333333333,
+    "stack" : "perl",
+    "cost_usd" : 1.1260254,
+    "complete" : true,
+    "output_tokens" : 21274,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-073119",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -5030,6 +5330,36 @@
     "complete" : true,
     "output_tokens" : 8760,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-110533",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 323387,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 9,
+    "project" : 1,
+    "wall_min" : 1.6237833333333334,
+    "stack" : "python",
+    "cost_usd" : 0.7882588,
+    "complete" : true,
+    "output_tokens" : 12959,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-112223",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 443136,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 13,
+    "project" : 1,
+    "wall_min" : 2.47875,
+    "stack" : "python",
+    "cost_usd" : 0.9823529999999999,
+    "complete" : true,
+    "output_tokens" : 17514,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20260929-100428",
@@ -5467,6 +5797,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-110536",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 402100,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 2.29745,
+    "stack" : "rust",
+    "cost_usd" : 1.0400006,
+    "complete" : true,
+    "output_tokens" : 18721,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-112326",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 473902,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 14,
+    "project" : 1,
+    "wall_min" : 3.3699666666666666,
+    "stack" : "rust",
+    "cost_usd" : 1.3108128000000001,
+    "complete" : true,
+    "output_tokens" : 26396,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260929-101110",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -5900,6 +6260,36 @@
     "complete" : true,
     "output_tokens" : 13211,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-110636",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 410368,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 2.9126166666666666,
+    "stack" : "svelte-java",
+    "cost_usd" : 1.1841675999999999,
+    "complete" : true,
+    "output_tokens" : 22784,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-112421",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 412609,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 3.378433333333333,
+    "stack" : "svelte-java",
+    "cost_usd" : 1.2578969999999998,
+    "complete" : true,
+    "output_tokens" : 25374,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20260929-101803",
@@ -6337,6 +6727,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-110717",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 420487,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 12,
+    "project" : 1,
+    "wall_min" : 3.29575,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 1.0650445999999998,
+    "complete" : true,
+    "output_tokens" : 19787,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-112458",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 398668,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 3.5641333333333334,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 1.1327022000000002,
+    "complete" : true,
+    "output_tokens" : 21612,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261013-223049",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -6771,6 +7191,36 @@
     "output_tokens" : 16053,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-110758",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 407317,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 11,
+    "project" : 1,
+    "wall_min" : 4.228833333333333,
+    "stack" : "zig",
+    "cost_usd" : 1.095559,
+    "complete" : true,
+    "output_tokens" : 19955,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-112653",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 457779,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 13,
+    "project" : 1,
+    "wall_min" : 4.80975,
+    "stack" : "zig",
+    "cost_usd" : 1.236868,
+    "complete" : true,
+    "output_tokens" : 22672,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-220112",
     "attempts" : 5,
@@ -7147,6 +7597,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-112750",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 944679,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 28,
+    "project" : 2,
+    "wall_min" : 8.21165,
+    "stack" : "angular-java",
+    "cost_usd" : 2.6147974,
+    "complete" : true,
+    "output_tokens" : 53259,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-124716",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1281846,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 39,
+    "project" : 2,
+    "wall_min" : 9.845083333333333,
+    "stack" : "angular-java",
+    "cost_usd" : 3.1492101999999997,
+    "complete" : true,
+    "output_tokens" : 66945,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260930-195141",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -7520,6 +8000,36 @@
     "complete" : true,
     "output_tokens" : 33216,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-112840",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1061287,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 34,
+    "project" : 2,
+    "wall_min" : 8.335,
+    "stack" : "babashka+hammer",
+    "cost_usd" : 2.6854791999999996,
+    "complete" : true,
+    "output_tokens" : 48758,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-124818",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1210995,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 37,
+    "project" : 2,
+    "wall_min" : 9.614016666666666,
+    "stack" : "babashka+hammer",
+    "cost_usd" : 2.8653306,
+    "complete" : true,
+    "output_tokens" : 55580,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-223005",
@@ -7895,6 +8405,36 @@
     "complete" : true,
     "output_tokens" : 34766,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-113146",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1132101,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 33,
+    "project" : 2,
+    "wall_min" : 8.399933333333333,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 2.626534,
+    "complete" : true,
+    "output_tokens" : 47287,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-125515",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1351128,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 41,
+    "project" : 2,
+    "wall_min" : 9.255283333333333,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 2.9013866000000004,
+    "complete" : true,
+    "output_tokens" : 55650,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "low",
     "run_id" : "20261011-054401",
@@ -8272,6 +8812,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-113743",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 936154,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 30,
+    "project" : 2,
+    "wall_min" : 9.011433333333333,
+    "stack" : "django-python",
+    "cost_usd" : 2.348073,
+    "complete" : true,
+    "output_tokens" : 49019,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-125845",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1056155,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 27,
+    "project" : 2,
+    "wall_min" : 8.4358,
+    "stack" : "django-python",
+    "cost_usd" : 2.7032070000000004,
+    "complete" : true,
+    "output_tokens" : 58349,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-055155",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -8645,6 +9215,36 @@
     "complete" : true,
     "output_tokens" : 34449,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-113826",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1163551,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 34,
+    "project" : 2,
+    "wall_min" : 9.5935,
+    "stack" : "hotwire-rails",
+    "cost_usd" : 2.7912764,
+    "complete" : true,
+    "output_tokens" : 57573,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-125920",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1415710,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 44,
+    "project" : 2,
+    "wall_min" : 12.861666666666666,
+    "stack" : "hotwire-rails",
+    "cost_usd" : 3.6500454,
+    "complete" : true,
+    "output_tokens" : 84492,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-220256",
@@ -9022,6 +9622,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-114145",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1069270,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 31,
+    "project" : 2,
+    "wall_min" : 8.98325,
+    "stack" : "htmx-go",
+    "cost_usd" : 2.8632142,
+    "complete" : true,
+    "output_tokens" : 61351,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-130601",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1254495,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 38,
+    "project" : 2,
+    "wall_min" : 12.1933,
+    "stack" : "htmx-go",
+    "cost_usd" : 3.5737221999999997,
+    "complete" : true,
+    "output_tokens" : 82192,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-053534",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -9395,6 +10025,36 @@
     "complete" : true,
     "output_tokens" : 31548,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-114830",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1100070,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 34,
+    "project" : 2,
+    "wall_min" : 9.5353,
+    "stack" : "htmx-python",
+    "cost_usd" : 2.8148755999999997,
+    "complete" : true,
+    "output_tokens" : 62709,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-130858",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1116884,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 33,
+    "project" : 2,
+    "wall_min" : 9.840883333333334,
+    "stack" : "htmx-python",
+    "cost_usd" : 2.938301,
+    "complete" : true,
+    "output_tokens" : 65995,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-222049",
@@ -9772,6 +10432,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-114940",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 973225,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 28,
+    "project" : 2,
+    "wall_min" : 9.190716666666667,
+    "stack" : "htmx-thymeleaf-java",
+    "cost_usd" : 2.7846432,
+    "complete" : true,
+    "output_tokens" : 61857,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-131351",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1374380,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 38,
+    "project" : 2,
+    "wall_min" : 11.821833333333334,
+    "stack" : "htmx-thymeleaf-java",
+    "cost_usd" : 3.4495736,
+    "complete" : true,
+    "output_tokens" : 78247,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-055532",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -10145,6 +10835,36 @@
     "complete" : true,
     "output_tokens" : 50659,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-115210",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1628780,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 44,
+    "project" : 2,
+    "wall_min" : 15.403083333333333,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 3.7245584000000007,
+    "complete" : true,
+    "output_tokens" : 77693,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-131938",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2753286,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 68,
+    "project" : 2,
+    "wall_min" : 27.205216666666665,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 4.5730574,
+    "complete" : true,
+    "output_tokens" : 92339,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-230259",
@@ -10521,6 +11241,36 @@
     "output_tokens" : 26358,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-115930",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 700114,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 22,
+    "project" : 2,
+    "wall_min" : 5.858966666666666,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 1.9232449999999999,
+    "complete" : true,
+    "output_tokens" : 38833,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-132016",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1010498,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 30,
+    "project" : 2,
+    "wall_min" : 7.9252666666666665,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 2.433595,
+    "complete" : true,
+    "output_tokens" : 52414,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-232906",
     "attempts" : 5,
@@ -10895,6 +11645,36 @@
     "complete" : true,
     "output_tokens" : 41946,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-120032",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1651106,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 50,
+    "project" : 2,
+    "wall_min" : 18.057983333333333,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 3.4323259999999998,
+    "complete" : true,
+    "output_tokens" : 73059,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-132718",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 2324702,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 58,
+    "project" : 2,
+    "wall_min" : 15.914866666666667,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 4.4649418,
+    "complete" : true,
+    "output_tokens" : 91359,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-001346",
@@ -11271,6 +12051,36 @@
     "output_tokens" : 34760,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-120649",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1391234,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 42,
+    "project" : 2,
+    "wall_min" : 10.1157,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 2.8499592,
+    "complete" : true,
+    "output_tokens" : 58884,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-132939",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1251583,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 42,
+    "project" : 2,
+    "wall_min" : 11.250616666666666,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 3.0038519999999997,
+    "complete" : true,
+    "output_tokens" : 66630,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-004230",
     "attempts" : 5,
@@ -11645,6 +12455,36 @@
     "complete" : true,
     "output_tokens" : 31447,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-120912",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 980716,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 33,
+    "project" : 2,
+    "wall_min" : 7.341666666666667,
+    "stack" : "react-go",
+    "cost_usd" : 2.4767856000000004,
+    "complete" : true,
+    "output_tokens" : 50680,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-134237",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1217499,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 35,
+    "project" : 2,
+    "wall_min" : 8.956166666666666,
+    "stack" : "react-go",
+    "cost_usd" : 2.868052,
+    "complete" : true,
+    "output_tokens" : 61976,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-010701",
@@ -12021,6 +12861,36 @@
     "output_tokens" : 33061,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-121758",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 812079,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 25,
+    "project" : 2,
+    "wall_min" : 8.162866666666666,
+    "stack" : "react-rust",
+    "cost_usd" : 2.4728462,
+    "complete" : true,
+    "output_tokens" : 52160,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-134449",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1365969,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 44,
+    "project" : 2,
+    "wall_min" : 10.641116666666667,
+    "stack" : "react-rust",
+    "cost_usd" : 3.0844633999999997,
+    "complete" : true,
+    "output_tokens" : 67674,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-013354",
     "attempts" : 6,
@@ -12395,6 +13265,36 @@
     "complete" : true,
     "output_tokens" : 32998,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-121836",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1475521,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 33,
+    "project" : 2,
+    "wall_min" : 8.156683333333334,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 2.806203,
+    "complete" : true,
+    "output_tokens" : 49446,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-134829",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1759877,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 49,
+    "project" : 2,
+    "wall_min" : 9.460916666666666,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 3.2265958,
+    "complete" : true,
+    "output_tokens" : 60124,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-020538",
@@ -12772,6 +13672,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-122015",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 935951,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 29,
+    "project" : 2,
+    "wall_min" : 7.529716666666666,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 2.1909464,
+    "complete" : true,
+    "output_tokens" : 44663,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-135300",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1387643,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 40,
+    "project" : 2,
+    "wall_min" : 10.265983333333333,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 2.9336934,
+    "complete" : true,
+    "output_tokens" : 63614,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-060247",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -13145,6 +14075,36 @@
     "complete" : true,
     "output_tokens" : 32604,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-122734",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 811342,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 27,
+    "project" : 2,
+    "wall_min" : 6.798033333333334,
+    "stack" : "solid-go",
+    "cost_usd" : 2.2167348,
+    "complete" : true,
+    "output_tokens" : 45493,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-135653",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1334291,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 40,
+    "project" : 2,
+    "wall_min" : 9.892016666666667,
+    "stack" : "solid-go",
+    "cost_usd" : 3.1307248000000003,
+    "complete" : true,
+    "output_tokens" : 69018,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-024524",
@@ -13520,6 +14480,36 @@
     "complete" : true,
     "output_tokens" : 30955,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-122843",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 954123,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 35,
+    "project" : 2,
+    "wall_min" : 7.500466666666667,
+    "stack" : "svelte-java",
+    "cost_usd" : 2.4353246000000004,
+    "complete" : true,
+    "output_tokens" : 50062,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-135931",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1163968,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 37,
+    "project" : 2,
+    "wall_min" : 8.9928,
+    "stack" : "svelte-java",
+    "cost_usd" : 2.7790054,
+    "complete" : true,
+    "output_tokens" : 59330,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "high",
     "run_id" : "20260929-211659",
@@ -13897,6 +14887,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-122920",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 912883,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 29,
+    "project" : 2,
+    "wall_min" : 7.505216666666667,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 2.3424270000000003,
+    "complete" : true,
+    "output_tokens" : 46746,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-140450",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1313124,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 42,
+    "project" : 2,
+    "wall_min" : 11.1945,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 2.7682624000000002,
+    "complete" : true,
+    "output_tokens" : 56643,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-055535",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -14270,6 +15290,36 @@
     "complete" : true,
     "output_tokens" : 36503,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-123548",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1537166,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 40,
+    "project" : 2,
+    "wall_min" : 9.456,
+    "stack" : "sveltekit-ts",
+    "cost_usd" : 2.7651828,
+    "complete" : true,
+    "output_tokens" : 55506,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-140814",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1954296,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 50,
+    "project" : 2,
+    "wall_min" : 10.96245,
+    "stack" : "sveltekit-ts",
+    "cost_usd" : 3.2225951999999998,
+    "complete" : true,
+    "output_tokens" : 65992,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-221211",
@@ -14647,6 +15697,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-123750",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 883901,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 29,
+    "project" : 2,
+    "wall_min" : 7.774966666666667,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 2.5674036,
+    "complete" : true,
+    "output_tokens" : 53575,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-141011",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1362377,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 39,
+    "project" : 2,
+    "wall_min" : 16.062033333333332,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 3.3775454,
+    "complete" : true,
+    "output_tokens" : 73128,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261004-215501",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -15020,6 +16100,36 @@
     "complete" : true,
     "output_tokens" : 29858,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-123834",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 851660,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 27,
+    "project" : 2,
+    "wall_min" : 8.313016666666666,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 2.247224,
+    "complete" : true,
+    "output_tokens" : 45362,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-141750",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1023938,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 31,
+    "project" : 2,
+    "wall_min" : 7.950216666666667,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 2.650386,
+    "complete" : true,
+    "output_tokens" : 57454,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "high",
     "run_id" : "20260929-214020",
@@ -15397,6 +16507,36 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-124657",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 895493,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 30,
+    "project" : 2,
+    "wall_min" : 6.8680666666666665,
+    "stack" : "vue-go",
+    "cost_usd" : 2.3043009999999997,
+    "complete" : true,
+    "output_tokens" : 47611,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-142056",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1459086,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 41,
+    "project" : 2,
+    "wall_min" : 9.823716666666666,
+    "stack" : "vue-go",
+    "cost_usd" : 3.0210364000000003,
+    "complete" : true,
+    "output_tokens" : 64355,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20260930-040608",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -15770,6 +16910,21 @@
     "complete" : true,
     "output_tokens" : 34744,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-142713",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 912955,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 28,
+    "project" : 3,
+    "wall_min" : 8.908066666666667,
+    "stack" : "angular-java",
+    "cost_usd" : 2.3540754,
+    "complete" : true,
+    "output_tokens" : 48814,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20260930-202039",
@@ -16146,6 +17301,21 @@
     "output_tokens" : 35987,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-142754",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 987192,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 31,
+    "project" : 3,
+    "wall_min" : 10.121983333333333,
+    "stack" : "babashka+hammer",
+    "cost_usd" : 2.6429244,
+    "complete" : true,
+    "output_tokens" : 51045,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-212838",
     "attempts" : 6,
@@ -16520,6 +17690,21 @@
     "complete" : true,
     "output_tokens" : 32756,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-143214",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1013562,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 31,
+    "project" : 3,
+    "wall_min" : 7.894166666666667,
+    "stack" : "clojure+hammer",
+    "cost_usd" : 2.4854233999999997,
+    "complete" : true,
+    "output_tokens" : 47222,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261011-060831",
@@ -16927,6 +18112,21 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-143751",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1019614,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 31,
+    "project" : 3,
+    "wall_min" : 13.952716666666667,
+    "stack" : "django-python",
+    "cost_usd" : 2.6926496,
+    "complete" : true,
+    "output_tokens" : 61250,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-104300",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -17300,6 +18500,21 @@
     "complete" : true,
     "output_tokens" : 42163,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-143929",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 958280,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 29,
+    "project" : 3,
+    "wall_min" : 8.164216666666666,
+    "stack" : "hotwire-rails",
+    "cost_usd" : 2.430767,
+    "complete" : true,
+    "output_tokens" : 51709,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-224140",
@@ -17677,6 +18892,21 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-144144",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1098382,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 32,
+    "project" : 3,
+    "wall_min" : 13.49205,
+    "stack" : "htmx-go",
+    "cost_usd" : 3.4106846000000006,
+    "complete" : true,
+    "output_tokens" : 83145,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-060517",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -18050,6 +19280,21 @@
     "complete" : true,
     "output_tokens" : 41583,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-144915",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1017560,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 30,
+    "project" : 3,
+    "wall_min" : 13.6866,
+    "stack" : "htmx-python",
+    "cost_usd" : 3.0793628,
+    "complete" : true,
+    "output_tokens" : 74716,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-230049",
@@ -18427,6 +19672,21 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-145335",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1078209,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 30,
+    "project" : 3,
+    "wall_min" : 12.424216666666666,
+    "stack" : "htmx-thymeleaf-java",
+    "cost_usd" : 3.2029142000000004,
+    "complete" : true,
+    "output_tokens" : 75088,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-105214",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -18800,6 +20060,21 @@
     "complete" : true,
     "output_tokens" : 41176,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-145649",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1767951,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 45,
+    "project" : 3,
+    "wall_min" : 11.977833333333333,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 3.4295286000000003,
+    "complete" : true,
+    "output_tokens" : 70303,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-220428",
@@ -19175,6 +20450,21 @@
     "complete" : true,
     "output_tokens" : 30159,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-150435",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 717052,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 23,
+    "project" : 3,
+    "wall_min" : 6.20295,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 1.9523296,
+    "complete" : true,
+    "output_tokens" : 40658,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-223124",
@@ -19566,6 +20856,21 @@
     "output_tokens" : 53998,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-150750",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 2436535,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 49,
+    "project" : 3,
+    "wall_min" : 17.613666666666667,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 4.1104906,
+    "complete" : true,
+    "output_tokens" : 86805,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260929-231630",
     "attempts" : 6,
@@ -19940,6 +21245,21 @@
     "complete" : true,
     "output_tokens" : 37724,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-151036",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1110462,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 31,
+    "project" : 3,
+    "wall_min" : 9.95115,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 2.6539854,
+    "complete" : true,
+    "output_tokens" : 56470,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260929-235318",
@@ -20316,6 +21636,21 @@
     "output_tokens" : 33369,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-151217",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 1046354,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 33,
+    "project" : 3,
+    "wall_min" : 15.855583333333334,
+    "stack" : "react-go",
+    "cost_usd" : 2.398015,
+    "complete" : true,
+    "output_tokens" : 50193,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-002803",
     "attempts" : 6,
@@ -20691,6 +22026,21 @@
     "output_tokens" : 32083,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "medium",
+    "run_id" : "20261222-152217",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 844298,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 26,
+    "project" : 3,
+    "wall_min" : 7.71635,
+    "stack" : "react-rust",
+    "cost_usd" : 2.281953,
+    "complete" : true,
+    "output_tokens" : 49000,
+    "model" : "claude-opus-5-6"
+  }, {
     "effort" : "xhigh",
     "run_id" : "20260930-005931",
     "attempts" : 6,
@@ -21065,6 +22415,21 @@
     "complete" : true,
     "output_tokens" : 35228,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-152750",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1674405,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 39,
+    "project" : 3,
+    "wall_min" : 8.718333333333334,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 3.1589568000000003,
+    "complete" : true,
+    "output_tokens" : 55208,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-013500",
@@ -21442,6 +22807,21 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-152936",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 908541,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 28,
+    "project" : 3,
+    "wall_min" : 8.546966666666666,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 2.3423610000000004,
+    "complete" : true,
+    "output_tokens" : 50036,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-061748",
     "attempts" : 5,
     "steps_passed" : 5,
@@ -21815,6 +23195,21 @@
     "complete" : true,
     "output_tokens" : 32367,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-153128",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 882029,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 26,
+    "project" : 3,
+    "wall_min" : 7.3808,
+    "stack" : "solid-go",
+    "cost_usd" : 2.3177084,
+    "complete" : true,
+    "output_tokens" : 50187,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-021319",
@@ -22190,6 +23585,21 @@
     "complete" : true,
     "output_tokens" : 30607,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-153827",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 804826,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 24,
+    "project" : 3,
+    "wall_min" : 7.624483333333333,
+    "stack" : "svelte-java",
+    "cost_usd" : 2.2580999999999998,
+    "complete" : true,
+    "output_tokens" : 48821,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "xhigh",
     "run_id" : "20260930-025223",
@@ -22567,6 +23977,21 @@
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
+    "run_id" : "20261222-153944",
+    "attempts" : 5,
+    "steps_passed" : 5,
+    "input_tokens" : 954892,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 34,
+    "project" : 3,
+    "wall_min" : 7.74135,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 2.2764712,
+    "complete" : true,
+    "output_tokens" : 48510,
+    "model" : "claude-opus-5-6"
+  }, {
+    "effort" : "medium",
     "run_id" : "20261011-061059",
     "attempts" : 6,
     "steps_passed" : 5,
@@ -22940,6 +24365,21 @@
     "complete" : true,
     "output_tokens" : 31130,
     "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "medium",
+    "run_id" : "20261222-154018",
+    "attempts" : 6,
+    "steps_passed" : 5,
+    "input_tokens" : 1141624,
+    "agent" : "claude-code 2.1.355",
+    "tool_calls" : 36,
+    "project" : 3,
+    "wall_min" : 10.233666666666666,
+    "stack" : "sveltekit-ts",
+    "cost_usd" : 2.44355,
+    "complete" : true,
+    "output_tokens" : 51489,
+    "model" : "claude-opus-5-6"
   }, {
     "effort" : "medium",
     "run_id" : "20261004-225257",
@@ -25296,6 +26736,21 @@
     "output_tokens" : 180250,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261222-194455",
+    "attempts" : 23,
+    "steps_passed" : 20,
+    "input_tokens" : 55564907,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 1041,
+    "project" : 5,
+    "wall_min" : 147.53451666666666,
+    "stack" : "lustre-gleam",
+    "cost_usd" : 45.538977200000005,
+    "complete" : true,
+    "output_tokens" : 304106,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-082342",
     "attempts" : 20,
@@ -25414,6 +26869,21 @@
     "cost_usd" : 15.292237200000002,
     "complete" : true,
     "output_tokens" : 123066,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261222-194458",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 39843038,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 691,
+    "project" : 5,
+    "wall_min" : 114.98763333333333,
+    "stack" : "nextjs-ts",
+    "cost_usd" : 32.818766,
+    "complete" : true,
+    "output_tokens" : 223853,
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
@@ -25536,6 +27006,21 @@
     "output_tokens" : 143442,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261222-221429",
+    "attempts" : 24,
+    "steps_passed" : 20,
+    "input_tokens" : 47867685,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 803,
+    "project" : 5,
+    "wall_min" : 126.8796,
+    "stack" : "phoenix-liveview",
+    "cost_usd" : 39.152953600000004,
+    "complete" : true,
+    "output_tokens" : 259508,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261012-201311",
     "attempts" : 23,
@@ -25654,6 +27139,21 @@
     "cost_usd" : 17.9393896,
     "complete" : true,
     "output_tokens" : 139404,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261223-035207",
+    "attempts" : 22,
+    "steps_passed" : 20,
+    "input_tokens" : 41626746,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 712,
+    "project" : 5,
+    "wall_min" : 110.97265,
+    "stack" : "re-frame-clojure",
+    "cost_usd" : 34.019892399999996,
+    "complete" : true,
+    "output_tokens" : 228343,
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
@@ -25776,6 +27276,21 @@
     "output_tokens" : 129299,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261222-225633",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 36483750,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 654,
+    "project" : 5,
+    "wall_min" : 108.098,
+    "stack" : "react-go",
+    "cost_usd" : 31.8571028,
+    "complete" : true,
+    "output_tokens" : 224347,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-082336",
     "attempts" : 20,
@@ -25894,6 +27409,21 @@
     "cost_usd" : 16.577045599999998,
     "complete" : true,
     "output_tokens" : 138172,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261223-010655",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 41852773,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 752,
+    "project" : 5,
+    "wall_min" : 133.00786666666667,
+    "stack" : "react-rust",
+    "cost_usd" : 35.699709999999996,
+    "complete" : true,
+    "output_tokens" : 254447,
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
@@ -26016,6 +27546,21 @@
     "output_tokens" : 124924,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261223-011910",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 39263434,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 720,
+    "project" : 5,
+    "wall_min" : 119.18576666666667,
+    "stack" : "reagami+squint-clojure",
+    "cost_usd" : 32.962804,
+    "complete" : true,
+    "output_tokens" : 216887,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261012-201824",
     "attempts" : 22,
@@ -26136,6 +27681,21 @@
     "output_tokens" : 129909,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261223-035841",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 39566348,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 764,
+    "project" : 5,
+    "wall_min" : 109.29,
+    "stack" : "replicant-clojure",
+    "cost_usd" : 33.199408399999996,
+    "complete" : true,
+    "output_tokens" : 230173,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-125525",
     "attempts" : 20,
@@ -26254,6 +27814,21 @@
     "cost_usd" : 15.3713836,
     "complete" : true,
     "output_tokens" : 122262,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261223-062719",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 34346528,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 764,
+    "project" : 5,
+    "wall_min" : 107.4605,
+    "stack" : "solid-go",
+    "cost_usd" : 30.603382000000007,
+    "complete" : true,
+    "output_tokens" : 226483,
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
@@ -26391,6 +27966,21 @@
     "output_tokens" : 135286,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261223-062755",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 39627639,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 767,
+    "project" : 5,
+    "wall_min" : 115.16476666666667,
+    "stack" : "svelte-java",
+    "cost_usd" : 33.951327599999985,
+    "complete" : true,
+    "output_tokens" : 238544,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261013-204034",
     "attempts" : 20,
@@ -26511,6 +28101,21 @@
     "output_tokens" : 129183,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261223-090851",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 34182691,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 678,
+    "project" : 5,
+    "wall_min" : 104.95858333333334,
+    "stack" : "svelte-kotlin",
+    "cost_usd" : 29.7241412,
+    "complete" : true,
+    "output_tokens" : 208655,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-114622",
     "attempts" : 20,
@@ -26629,6 +28234,21 @@
     "cost_usd" : 16.0247776,
     "complete" : true,
     "output_tokens" : 133135,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261223-084843",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 38989553,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 793,
+    "project" : 5,
+    "wall_min" : 120.6532,
+    "stack" : "sveltekit-ts",
+    "cost_usd" : 33.472348,
+    "complete" : true,
+    "output_tokens" : 242389,
     "model" : "gpt-6.3-astra"
   }, {
     "effort" : "medium",
@@ -26781,6 +28401,21 @@
     "output_tokens" : 139293,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261223-112434",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 40825729,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 774,
+    "project" : 5,
+    "wall_min" : 117.246,
+    "stack" : "thymeleaf-java",
+    "cost_usd" : 34.9032548,
+    "complete" : true,
+    "output_tokens" : 243804,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261016-101119",
     "attempts" : 20,
@@ -26901,6 +28536,21 @@
     "output_tokens" : 125518,
     "model" : "gpt-6.3-astra"
   }, {
+    "effort" : "high",
+    "run_id" : "20261223-113653",
+    "attempts" : 21,
+    "steps_passed" : 20,
+    "input_tokens" : 37330580,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 637,
+    "project" : 5,
+    "wall_min" : 109.33336666666666,
+    "stack" : "vanillajs-go",
+    "cost_usd" : 31.8178388,
+    "complete" : true,
+    "output_tokens" : 221929,
+    "model" : "gpt-6.3-astra"
+  }, {
     "effort" : "medium",
     "run_id" : "20261013-204037",
     "attempts" : 20,
@@ -27019,6 +28669,21 @@
     "cost_usd" : 15.1259592,
     "complete" : true,
     "output_tokens" : 122454,
+    "model" : "gpt-6.3-astra"
+  }, {
+    "effort" : "high",
+    "run_id" : "20261223-140251",
+    "attempts" : 20,
+    "steps_passed" : 20,
+    "input_tokens" : 38278320,
+    "agent" : "codex 0.177.3",
+    "tool_calls" : 748,
+    "project" : 5,
+    "wall_min" : 112.35451666666667,
+    "stack" : "vue-go",
+    "cost_usd" : 32.08995399999999,
+    "complete" : true,
+    "output_tokens" : 220605,
     "model" : "gpt-6.3-astra"
   } ]
 }
